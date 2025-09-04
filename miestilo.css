@@ -1,0 +1,190 @@
+body {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+
+	margin: auto ;
+	width: 100%;
+	background-color: #F2F2F2;
+	font-family: Arial, Helvetica, Sans-Serif;
+}
+main {
+	width: 98%;
+	margin: auto;
+	background-color: #CDBE78;
+}
+
+/*HEADER*/
+header {
+	min-height: 12em;
+	width: 100%;
+	background-color: #383838;
+	color: #fff;
+	text-align: center;
+	font-size: 100%;
+}
+h1{
+	padding-left: 1em;
+	font-weight: 300;
+	padding-top: 2em;
+
+	padding: 2em 0 5px 1em;
+	letter-spacing: 1em;
+}
+.titulo {
+	display: inline-block;
+	border-bottom: solid 1px #fff;
+}
+
+/*NAVEGACION PRINCIPAL*/
+.navegacion-caja {
+	width: 100%;
+	display: inline-block;
+	color: #fff;
+	background: #066163;
+}
+.navegacion-caja ul {
+	text-align: center;
+	margin: 0;
+}
+.navegacion-item a {
+	text-decoration: none;
+	color: #fff;
+	padding: 1em 1em;
+	display: block;
+}
+.nav-actual {
+	font-weight: bold;
+}
+
+.navegacion-item:hover {
+	background: #383838;
+	border-left: solid 2px #fff;
+}
+.navegacion-item a:active {
+	font-weight: bold;
+}
+.navegacion-item {
+	list-style: none;
+	display: inline-block;
+
+	border-left: solid 2px #383838;
+	transition: all .3s;
+}
+.navegacion-item--especial {
+	border-right: solid 2px #383838;
+}
+/*PRODUCTOS*/
+.seccion-lista-productos {
+	width: 100%;
+	font-size: 100%;
+	background-color: #CDBE78;
+	color: #000;
+}
+.lista-productos__content {
+	background: #fff;
+}
+.lista-productos__caja {
+	background: #fff;
+	text-align: center;
+	margin: 1em;
+
+	display: inline-block;
+	width: 21%;
+	height: 400px;
+}
+hr {
+	padding: 0;
+	margin: 0;
+}
+.lista-productos__img {
+	height: auto;
+	width: 100%;
+	object-fit: contain;
+}
+.lista-productos-texto h3{
+	font-size: 80%;	
+}
+.descripcion-producto {
+	margin: 0;
+	padding-bottom: 1em;
+}
+
+/*PIE DE PAGINA*/
+footer {
+	text-align: center;
+    color: #fff;
+    background-color: #066163;
+    width: 100%;
+    clear: both;
+}
+footer > p {
+	margin: 0;
+	padding: 5px 0;
+}
+
+/* ESTILOS PARA HISTORIA */
+main {
+	text-align: center;
+}
+.historia-titulos {
+	font-size: 140%;
+	padding: 1em;
+	margin: 0;
+}
+.historia-parrafos {
+	margin: 0;
+	padding: 0.5em 1em;
+	font-size: 120%;
+}
+.historia-content-img {
+	width: 50%;
+	margin: auto;
+}
+.historia-content-img > img {
+	border: 2px solid #F2F2F2;
+	max-height: 400px;
+	object-fit: contain cover;
+}
+/* ESTILOS FORMAS DE PAGO*/
+main {
+	text-align: center;
+	min-height: 400px;
+}
+.formasdepago-caja {
+	text-align: center;
+}
+.formasdepago-content h2 {
+	font-size: 140%;
+	padding: 3em;
+	margin: 0;
+}
+.formasdepago-content p {
+	margin: 1em 0 0 0;
+	padding-bottom: 1em;
+
+	font-size: 140%;
+	font-weight: bold;
+}
+.marcadopagoimg {
+	text-align: center;
+	width: 50%;
+	margin: auto;
+}
+.mercadopagoimg > img {
+	object-fit: contain cover;
+}
+/* ESTILOS UBICACION */
+
+.ubicacion-caja {
+	min-height: 400px;
+	padding-top: 3em;
+}
+.ubicacion-caja img {
+	width: 50%;
+	border: 2px solid #000;
+}
+.ubicacion-caja p {
+	font-size: 90%;
+	font-weight: bold;
+}
